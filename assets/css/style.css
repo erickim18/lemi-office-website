@@ -412,7 +412,6 @@ em { font-style: italic; }
 
 /* Packages */
 .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
-.packs--two { grid-template-columns: repeat(2, 1fr); }
 .pack { display: flex; flex-direction: column; padding: clamp(28px, 2.8vw, 44px); background: var(--paper); border: 1px solid var(--line); transition: border-color 0.4s, transform 0.7s var(--ease); }
 .pack:hover { border-color: var(--ink); transform: translateY(-4px); }
 .pack h3 { margin: 18px 0 16px; }
@@ -623,7 +622,7 @@ figure:hover > .team__im img { transform: scale(1.035); }
   .steps li { padding: 26px 0 34px; border-top: 1px solid var(--line); }
   .steps li:first-child { border-top-color: var(--ink); }
   .steps h3 { margin-top: 22px; }
-  .packs, .packs--two { grid-template-columns: 1fr; }
+  .packs { grid-template-columns: 1fr; }
   .pack__p { padding-top: 28px; }
 
   .member__fig, .member__txt, .member:nth-of-type(odd) .member__fig, .member:nth-of-type(odd) .member__txt { grid-column: 1 / -1; grid-row: auto; }
