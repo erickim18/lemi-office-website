@@ -33,4 +33,4 @@ We finish with relaxation care, for healthier-looking hair and scalp.
 
 ## How to fit it in
 
-Our hydration head spa takes about 60 minutes. Add a blowout to leave ready for the day, or pair a head spa with your next haircut. The best results come with regular care, which is why we also offer packages of three sessions. See the [Head Spa menu](head-spa.html) for details and prices.
+Our signature head spa takes about 60 minutes. Add a blowout to leave ready for the day, or pair a head spa with your next haircut. The best results come with regular care, which is why we also offer packages of three sessions. See the [Head Spa menu](head-spa.html) for details and prices.
