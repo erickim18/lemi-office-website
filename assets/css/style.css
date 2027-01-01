@@ -372,6 +372,8 @@ em { font-style: italic; }
 .plist tbody th.plist__wide { padding-right: 0; }
 .plist__opt { display: flex; justify-content: space-between; gap: 24px; margin-top: 16px; font-size: 15.5px; }
 .plist__optp { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.plist tbody .plist__grp th, .plist tbody .plist__grp td { padding-bottom: 0; border-bottom: 0; }
+.plist tbody .plist__sub th, .plist tbody .plist__sub td { padding-top: 16px; font-size: 15.5px; }
 .plist td.na { color: rgba(21, 18, 15, 0.3); }
 .plist--teams td { width: clamp(116px, 12vw, 170px); }
 .plist--levels td { width: clamp(68px, 7.4vw, 108px); }
