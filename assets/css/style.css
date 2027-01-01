@@ -368,6 +368,7 @@ em { font-style: italic; }
 .plist__x { display: block; margin-top: 7px; max-width: 52ch; font-size: 13.5px; line-height: 1.62; color: var(--mute); }
 .plist td { width: clamp(72px, 9.4vw, 148px); padding: 24px 0 21px; text-align: right; font-size: 15.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .plist td sup { position: absolute; margin: -0.1em 0 0 2px; font-size: 0.72em; color: var(--camel); line-height: inherit; }
+.plist__dep { display: block; margin-top: 5px; font-size: 12px; color: var(--mute); }
 .plist td.na { color: rgba(21, 18, 15, 0.3); }
 .plist--teams td { width: clamp(116px, 12vw, 170px); }
 .plist--levels td { width: clamp(68px, 7.4vw, 108px); }
@@ -406,6 +407,7 @@ em { font-style: italic; }
 
 /* Packages */
 .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
+.packs--two { grid-template-columns: repeat(2, 1fr); }
 .pack { display: flex; flex-direction: column; padding: clamp(28px, 2.8vw, 44px); background: var(--paper); border: 1px solid var(--line); transition: border-color 0.4s, transform 0.7s var(--ease); }
 .pack:hover { border-color: var(--ink); transform: translateY(-4px); }
 .pack h3 { margin: 18px 0 16px; }
@@ -616,7 +618,7 @@ figure:hover > .team__im img { transform: scale(1.035); }
   .steps li { padding: 26px 0 34px; border-top: 1px solid var(--line); }
   .steps li:first-child { border-top-color: var(--ink); }
   .steps h3 { margin-top: 22px; }
-  .packs { grid-template-columns: 1fr; }
+  .packs, .packs--two { grid-template-columns: 1fr; }
   .pack__p { padding-top: 28px; }
 
   .member__fig, .member__txt, .member:nth-of-type(odd) .member__fig, .member:nth-of-type(odd) .member__txt { grid-column: 1 / -1; grid-row: auto; }
